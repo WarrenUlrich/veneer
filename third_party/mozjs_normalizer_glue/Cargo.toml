@@ -1,0 +1,22 @@
+# mozjs_normalizer_glue 153.8.0 (MPL-2.0, https://github.com/servo/mozjs), patched in by the
+# workspace: its build script ran cbindgen, whose `cargo metadata` inherits cargo-xwin's
+# `-C linker-flavor=lld-link` and fails on the host. This one writes the header cbindgen made.
+[package]
+edition = "2021"
+name = "mozjs_normalizer_glue"
+version = "153.8.0"
+build = "build.rs"
+links = "normalizer_glue"
+description = "copy of normalizer_glue for mozjs-sys, with its cbindgen header checked in"
+license = "MPL-2.0"
+repository = "https://github.com/servo/mozjs"
+
+[lib]
+name = "mozjs_normalizer_glue"
+path = "src/lib.rs"
+
+[dependencies]
+encoding_rs = { version = "0.8", features = ["std"] }
+icu_normalizer = { version = "=153.8.0", features = ["compiled_data", "utf16_iter", "latin1"], package = "mozjs_icu_normalizer" }
+smallvec = "1.9.0"
+write16 = { version = "1.0", features = ["smallvec"] }

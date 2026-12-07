@@ -1,0 +1,13 @@
+[package]
+name = "veneer-js-macros"
+version = "0.1.0"
+edition = "2021"
+description = "The attributes that bind Rust to JS through veneer-js: modules, functions, classes, methods, conversions."
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full", "extra-traits", "visit-mut"] }

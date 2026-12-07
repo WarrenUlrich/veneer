@@ -1,0 +1,9 @@
+[package]
+name = "veneer-dts"
+version = "0.1.0"
+edition = "2021"
+description = "Writes a game API's TypeScript declarations (`.d.ts`) from the Rust that binds it with veneer-js."
+
+[dependencies]
+syn = { version = "2", features = ["full"] }
+proc-macro2 = "1"

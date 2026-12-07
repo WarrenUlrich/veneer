@@ -1,0 +1,15 @@
+[package]
+name = "veneer-js"
+version = "0.1.0"
+edition = "2021"
+description = "A binding layer over SpiderMonkey (mozjs): runtimes, values, conversions, classes, TypeScript and the async driver an API is written in."
+
+[dependencies]
+# SpiderMonkey, built from source without Intl (no ICU: two thirds of its size) and with its JIT.
+mozjs = { version = "0.28", default-features = false, features = ["jit", "libz-sys"] }
+veneer-js-macros = { path = "../js-macros" }
+serde = { workspace = true }
+# TypeScript modules compiled to JS as they load: types stripped, source maps kept.
+oxc = { version = "0.161", default-features = false, features = ["ast_visit", "codegen", "semantic", "transformer"] }
+# The source maps, read back to put stack traces on the TypeScript's lines.
+oxc_sourcemap = "10"

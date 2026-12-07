@@ -1,0 +1,12 @@
+[package]
+name = "veneer-ui"
+version = "0.1.0"
+edition = "2021"
+description = "UI in TSX over a game: an element tree that scripts' TSX builds, laid out with taffy and painted with egui."
+
+[dependencies]
+js = { package = "veneer-js", path = "../js" }
+egui = { workspace = true, features = ["default_fonts"] }
+serde = { workspace = true }
+serde_json = { workspace = true }
+taffy = { workspace = true }

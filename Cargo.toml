@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = ["js", "js-macros", "dts", "ui"]
+exclude = ["third_party/mozjs_normalizer_glue"]
+
+[workspace.dependencies]
+egui = { version = "0.37", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+taffy = { version = "0.16", default-features = false, features = ["std", "flexbox", "taffy_tree"] }
+
+# mozjs-sys's glue without cbindgen at build time (see its Cargo.toml). A workspace using veneer
+# patches it in the same way: `[patch.crates-io]` only counts in the workspace's root.
+[patch.crates-io]
+mozjs_normalizer_glue = { path = "third_party/mozjs_normalizer_glue" }
