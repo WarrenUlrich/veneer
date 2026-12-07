@@ -1,0 +1,88 @@
+{
+  "colors": {
+    "background": "#18181b",
+    "surface": "#202024",
+    "surface2": "#27272a",
+    "hover": "#303035",
+    "border": "#2e2e33",
+    "text": "#e4e4e7",
+    "muted": "#a1a1aa",
+    "faint": "#71717a",
+    "accent": "#d4424b",
+    "accentHover": "#df545c",
+    "danger": "#dc4444",
+    "success": "#22b65e",
+    "warning": "#eaaa1e",
+    "info": "#468cf0",
+    "track": "#3a3a40",
+    "trackHover": "#46464e"
+  },
+  "elements": {
+    "button": {
+      "flexDirection": "row",
+      "alignItems": "center",
+      "justifyContent": "center",
+      "gap": 6,
+      "padding": [6, 12],
+      "background": "surface2",
+      "color": "text",
+      "fontWeight": 500,
+      "borderRadius": 6,
+      "borderWidth": 1,
+      "borderColor": "border",
+      "hover": { "background": "hover" },
+      "active": { "background": "#3a3a40" },
+      "disabled": { "opacity": 0.45 }
+    },
+    "button.primary": {
+      "background": "accent",
+      "color": "#ffffff",
+      "borderWidth": 0,
+      "hover": { "background": "#df545c" },
+      "active": { "background": "#b8363e" }
+    },
+    "button.danger": {
+      "background": "danger",
+      "color": "#ffffff",
+      "borderWidth": 0,
+      "hover": { "background": "#e45858" },
+      "active": { "background": "#c03a3a" }
+    },
+    "button.ghost": {
+      "background": "transparent",
+      "borderWidth": 0,
+      "hover": { "background": "hover" },
+      "active": { "background": "surface2" }
+    },
+    "input": {
+      "height": 30,
+      "padding": [0, 10],
+      "background": "#141416",
+      "borderRadius": 6,
+      "borderWidth": 1,
+      "borderColor": "border",
+      "hover": { "borderColor": "#45454d" },
+      "disabled": { "opacity": 0.45 }
+    },
+    "select": {
+      "height": 30,
+      "padding": [0, 10],
+      "background": "#141416",
+      "borderRadius": 6,
+      "borderWidth": 1,
+      "borderColor": "border",
+      "hover": { "borderColor": "#45454d" },
+      "disabled": { "opacity": 0.45 }
+    },
+    "toggle": { "disabled": { "opacity": 0.45 } },
+    "slider": { "disabled": { "opacity": 0.45 } },
+    "window": {
+      "background": "background",
+      "borderRadius": 10,
+      "borderWidth": 1,
+      "borderColor": "border",
+      "shadow": true
+    },
+    "title": { "fontSize": 13, "fontWeight": 600, "color": "text" }
+  }
+}
